@@ -1,5 +1,6 @@
 import React, { useEffect, useRef } from "react";
 import { AtomIcon, GitBranch, Code, Database, Cpu, Zap, Globe, Rocket } from "lucide-react";
+import techxeraLogo from "@/assets/techxera-logo.png";
 
 const WhyUsSection = () => {
   const techIcons = [
@@ -153,7 +154,7 @@ const WhyUsSection = () => {
               {/* Center glow effect with Techxera logo */}
               <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
                 <div className="w-28 h-28 rounded-full bg-primary/10 animate-pulse flex items-center justify-center">
-                  <img src="/src/assets/techxera-logo.png" alt="Techxera" className="w-20 h-20 object-contain" />
+                  <img src={techxeraLogo} alt="Techxera" className="w-20 h-20 object-contain" />
                 </div>
               </div>
             </div>
