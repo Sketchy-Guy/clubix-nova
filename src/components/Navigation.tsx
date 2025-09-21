@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Menu, X } from "lucide-react";
+import techxeraLogo from "@/assets/techxera-logo.png";
 
 const Navigation = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -22,7 +23,7 @@ const Navigation = () => {
           {/* Logo */}
           <div className="flex items-center gap-3">
             <div className="w-8 h-8 rounded-full overflow-hidden flex items-center justify-center bg-transparent">
-              <img src="/src/assets/techxera-logo.png" alt="TECHXERA" className="w-full h-full object-contain" />
+              <img src={techxeraLogo} alt="TECHXERA" className="w-full h-full object-contain" />
             </div>
             <div className="text-xl font-bold cyber-text-lg">
               TECHXERA
