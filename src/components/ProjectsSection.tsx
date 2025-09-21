@@ -26,27 +26,35 @@ const ProjectsSection = () => {
               </p>
             </div>
             
-            <div className="flex justify-center items-center gap-12 mb-8">
-              <div className="text-center animate-cyber-float">
-                <img 
-                  src={techxeraLogo} 
-                  alt="TECHXERA Logo" 
-                  className="w-24 h-24 mx-auto mb-4 cyber-glow"
-                />
-                <h4 className="text-xl font-bold cyber-text">TECHXERA</h4>
-                <p className="text-sm text-muted-foreground">Innovation Hub</p>
+            <div className="flex flex-col items-center gap-6 mb-8">
+              {/* Top row: logos and centered X */}
+              <div className="flex items-center justify-center gap-12">
+                <div className="animate-cyber-float">
+                  <div className="w-24 h-24 rounded-full overflow-hidden flex items-center justify-center bg-transparent">
+                    <img src={techxeraLogo} alt="TECHXERA Logo" className="w-full h-full object-contain cyber-glow" />
+                  </div>
+                </div>
+
+                <div className="text-4xl cyber-text animate-glow-pulse">×</div>
+
+                <div className="animate-cyber-float" style={{ animationDelay: '1s' }}>
+                  <div className="w-24 h-24 rounded-full overflow-hidden flex items-center justify-center bg-transparent">
+                    <img src={logisaarLogo} alt="LogiSaar Logo" className="w-full h-full object-contain cyber-glow" />
+                  </div>
+                </div>
               </div>
-              
-              <div className="text-4xl cyber-text animate-glow-pulse">×</div>
-              
-              <div className="text-center animate-cyber-float" style={{ animationDelay: '1s' }}>
-                <img 
-                  src={logisaarLogo} 
-                  alt="LogiSaar Logo" 
-                  className="w-24 h-24 mx-auto mb-4 cyber-glow"
-                />
-                <h4 className="text-xl font-bold cyber-text">LogiSaar</h4>
-                <p className="text-sm text-muted-foreground">Code with Purpose. Logic with Soul.</p>
+
+              {/* Bottom row: labels under each logo, aligned with the images above */}
+              <div className="flex items-start justify-center gap-12 w-full max-w-md">
+                <div className="text-center w-1/2">
+                  <h4 className="text-xl font-bold cyber-text">TECHXERA</h4>
+                  <p className="text-sm text-muted-foreground">Innovation Hub</p>
+                </div>
+
+                <div className="text-center w-1/2">
+                  <h4 className="text-xl font-bold cyber-text">LogiSaar</h4>
+                  <p className="text-sm text-muted-foreground">Code with Purpose. Logic with Soul.</p>
+                </div>
               </div>
             </div>
           </div>

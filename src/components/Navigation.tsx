@@ -21,7 +21,9 @@ const Navigation = () => {
         <div className="flex items-center justify-between h-16">
           {/* Logo */}
           <div className="flex items-center gap-3">
-            <img src="/src/assets/techxera-logo.png" alt="TECHXERA" className="h-8 w-8" />
+            <div className="w-8 h-8 rounded-full overflow-hidden flex items-center justify-center bg-transparent">
+              <img src="/src/assets/techxera-logo.png" alt="TECHXERA" className="w-full h-full object-contain" />
+            </div>
             <div className="text-xl font-bold cyber-text-lg">
               TECHXERA
             </div>
