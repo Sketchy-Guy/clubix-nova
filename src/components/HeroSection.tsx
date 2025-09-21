@@ -22,7 +22,7 @@ const HeroSection = () => {
             </div>
             
             <p className="text-xl text-muted-foreground max-w-lg">
-              &lt;p&gt;An open coding community where you can explore, collaborate, and engage with friends on various coding activities and projects.&lt;/p&gt;
+              &lt;p&gt;From a small HTML class to NIT BBSR's biggest coding community.&lt;/p&gt;
             </p>
             
             <div className="flex gap-4">

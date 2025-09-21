@@ -1,9 +1,10 @@
 import Navigation from "@/components/Navigation";
 import HeroSection from "@/components/HeroSection";
-import AboutSection from "@/components/AboutSection";
-import ServicesSection from "@/components/ServicesSection";
+import WhyUsSection from "@/components/WhyUsSection";
 import ProjectsSection from "@/components/ProjectsSection";
 import RoadmapsSection from "@/components/RoadmapsSection";
+import MembersSection from "@/components/MembersSection";
+import AlumniSection from "@/components/AlumniSection";
 import EventsSection from "@/components/EventsSection";
 import ContactSection from "@/components/ContactSection";
 
@@ -17,12 +18,8 @@ const Index = () => {
           <HeroSection />
         </section>
         
-        <section id="about">
-          <AboutSection />
-        </section>
-        
-        <section id="services">
-          <ServicesSection />
+        <section id="why-us">
+          <WhyUsSection />
         </section>
         
         <section id="projects">
@@ -31,6 +28,14 @@ const Index = () => {
         
         <section id="roadmaps">
           <RoadmapsSection />
+        </section>
+        
+        <section id="members">
+          <MembersSection />
+        </section>
+        
+        <section id="alumni">
+          <AlumniSection />
         </section>
         
         <section id="events">
@@ -46,7 +51,7 @@ const Index = () => {
       <footer className="py-8 cyber-border border-b-0 border-l-0 border-r-0">
         <div className="container mx-auto px-6 text-center">
           <div className="cyber-text font-bold text-lg mb-2">
-            &lt;TechClub/&gt; IIITDMJ
+            TECHXERA - NIT BBSR
           </div>
           <p className="text-muted-foreground text-sm">
             Empowering minds through code. Building the future, one commit at a time.

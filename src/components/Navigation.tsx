@@ -7,10 +7,10 @@ const Navigation = () => {
 
   const navItems = [
     { name: "Home", href: "#home" },
-    { name: "About", href: "#about" },
-    { name: "Services", href: "#services" },
     { name: "Projects", href: "#projects" },
     { name: "Roadmaps", href: "#roadmaps" },
+    { name: "Members", href: "#members" },
+    { name: "Alumni", href: "#alumni" },
     { name: "Events", href: "#events" },
     { name: "Contact", href: "#contact" }
   ];
@@ -20,8 +20,11 @@ const Navigation = () => {
       <div className="container mx-auto px-6">
         <div className="flex items-center justify-between h-16">
           {/* Logo */}
-          <div className="text-2xl font-bold cyber-text-lg">
-            &lt;TechClub/&gt;
+          <div className="flex items-center gap-3">
+            <img src="/src/assets/techxera-logo.png" alt="TECHXERA" className="h-8 w-8" />
+            <div className="text-xl font-bold cyber-text-lg">
+              TECHXERA
+            </div>
           </div>
           
           {/* Desktop Navigation */}
