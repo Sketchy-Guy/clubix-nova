@@ -14,16 +14,155 @@ export type Database = {
   }
   public: {
     Tables: {
-      [_ in never]: never
+      otp_verifications: {
+        Row: {
+          contact: string
+          created_at: string
+          expires_at: string
+          id: string
+          otp_code: string
+          verified: boolean
+        }
+        Insert: {
+          contact: string
+          created_at?: string
+          expires_at: string
+          id?: string
+          otp_code: string
+          verified?: boolean
+        }
+        Update: {
+          contact?: string
+          created_at?: string
+          expires_at?: string
+          id?: string
+          otp_code?: string
+          verified?: boolean
+        }
+        Relationships: []
+      }
+      profiles: {
+        Row: {
+          created_at: string
+          email: string
+          id: string
+          updated_at: string
+        }
+        Insert: {
+          created_at?: string
+          email: string
+          id: string
+          updated_at?: string
+        }
+        Update: {
+          created_at?: string
+          email?: string
+          id?: string
+          updated_at?: string
+        }
+        Relationships: []
+      }
+      student_registrations: {
+        Row: {
+          branch: string
+          cash_id: string | null
+          created_at: string
+          email: string
+          email_verified: boolean
+          first_name: string
+          id: string
+          id_photo_url: string
+          last_name: string
+          middle_name: string | null
+          mobile_number: string
+          mobile_verified: boolean
+          payment_method: Database["public"]["Enums"]["payment_method"]
+          registration_status: Database["public"]["Enums"]["registration_status"]
+          screenshot_url: string | null
+          updated_at: string
+          utr_number: string | null
+          utr_verified: boolean
+        }
+        Insert: {
+          branch: string
+          cash_id?: string | null
+          created_at?: string
+          email: string
+          email_verified?: boolean
+          first_name: string
+          id?: string
+          id_photo_url: string
+          last_name: string
+          middle_name?: string | null
+          mobile_number: string
+          mobile_verified?: boolean
+          payment_method: Database["public"]["Enums"]["payment_method"]
+          registration_status?: Database["public"]["Enums"]["registration_status"]
+          screenshot_url?: string | null
+          updated_at?: string
+          utr_number?: string | null
+          utr_verified?: boolean
+        }
+        Update: {
+          branch?: string
+          cash_id?: string | null
+          created_at?: string
+          email?: string
+          email_verified?: boolean
+          first_name?: string
+          id?: string
+          id_photo_url?: string
+          last_name?: string
+          middle_name?: string | null
+          mobile_number?: string
+          mobile_verified?: boolean
+          payment_method?: Database["public"]["Enums"]["payment_method"]
+          registration_status?: Database["public"]["Enums"]["registration_status"]
+          screenshot_url?: string | null
+          updated_at?: string
+          utr_number?: string | null
+          utr_verified?: boolean
+        }
+        Relationships: []
+      }
+      user_roles: {
+        Row: {
+          created_at: string
+          id: string
+          role: Database["public"]["Enums"]["app_role"]
+          user_id: string
+        }
+        Insert: {
+          created_at?: string
+          id?: string
+          role: Database["public"]["Enums"]["app_role"]
+          user_id: string
+        }
+        Update: {
+          created_at?: string
+          id?: string
+          role?: Database["public"]["Enums"]["app_role"]
+          user_id?: string
+        }
+        Relationships: []
+      }
     }
     Views: {
       [_ in never]: never
     }
     Functions: {
-      [_ in never]: never
+      has_role: {
+        Args: {
+          _role: Database["public"]["Enums"]["app_role"]
+          _user_id: string
+        }
+        Returns: boolean
+      }
     }
     Enums: {
-      [_ in never]: never
+      app_role: "admin" | "user"
+      payment_method: "online" | "cash"
+      registration_status: "pending" | "verified" | "rejected"
     }
     CompositeTypes: {
       [_ in never]: never
@@ -150,6 +289,10 @@ export type CompositeTypes<
 
 export const Constants = {
   public: {
-    Enums: {},
+    Enums: {
+      app_role: ["admin", "user"],
+      payment_method: ["online", "cash"],
+      registration_status: ["pending", "verified", "rejected"],
+    },
   },
 } as const
